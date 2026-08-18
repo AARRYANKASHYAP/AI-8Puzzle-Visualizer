@@ -1,0 +1,107 @@
+/* --- Global Styling --- */
+body {
+    background-color: #f4f7f6;
+    font-family: 'Poppins', sans-serif; /* Modern, clean font */
+    color: #2c3e50;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+/* --- Premium Bootstrap Card Overrides --- */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+    transition: transform 0.3s ease;
+}
+
+.card-header {
+    border-top-left-radius: 15px !important;
+    border-top-right-radius: 15px !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* --- The 3x3 Puzzle Board --- */
+.puzzle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 110px); /* Slightly larger tiles */
+    grid-template-rows: repeat(3, 110px);
+    gap: 8px;
+    width: max-content;
+    background-color: #1e2b3c; /* Deep slate background */
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2), inset 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* --- Physical Puzzle Tiles --- */
+.puzzle-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #4facfe, #00f2fe); /* Beautiful bright blue gradient */
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    border-radius: 8px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+    
+    /* Creating a 3D block effect */
+    box-shadow: 
+        inset 0 2px 0 rgba(255, 255, 255, 0.4), /* Top highlight */
+        0 5px 0 #0288d1,                        /* 3D Bottom edge */
+        0 8px 10px rgba(0, 0, 0, 0.2);          /* Drop shadow */
+        
+    transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: default;
+    user-select: none;
+}
+
+/* --- The Empty Space --- */
+.empty-tile {
+    background-color: #141d26; /* Darker than the board to look recessed */
+    box-shadow: inset 0 8px 15px rgba(0, 0, 0, 0.6); /* Deep inner shadow */
+    color: transparent;
+    text-shadow: none;
+    border: none;
+}
+
+/* --- Button Enhancements --- */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 8px 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* --- Table & Accordion Polish --- */
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    font-weight: 500;
+    background-color: #f8f9fa;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #e3f2fd;
+    color: #0d6efd;
+}
